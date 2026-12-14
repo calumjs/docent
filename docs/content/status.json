@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-04-19T08:00:00Z",
+  "generatedAt": "2026-12-14T22:02:00Z",
   "openIssueCount": 1,
   "sourceSnapshot": {
-    "issueSetHash": "3a623d3207763770fb45e49b071e757db61998df3bb39502b26f62b155d39bff",
+    "issueSetHash": "589aa6c68f95d3b152d7c1ff84f591ad298b976923e2ccf8be9ed0823d0c9ecd",
     "openIssueCount": 1
   },
   "groups": [
@@ -13,7 +13,7 @@
         {
           "number": 15,
           "title": "Integrate with GSD (Get Shit Done) for spec-driven work surfacing",
-          "summary": "Proposal to surface GSD phase artifacts (discuss/plan/execute/verify) on the status and journal pages for repos that use GSD for spec-driven development.",
+          "summary": "Proposal to surface spec-driven development artifacts from GSD on the status and journal pages for repos using that workflow.",
           "url": "https://github.com/calumjs/docent/issues/15",
           "updatedAt": "2026-04-19T06:50:58Z",
           "labels": []
